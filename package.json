@@ -5,7 +5,7 @@
   "scripts": {
     "typecheck": "tsc --noEmit",
     "test": "bun test",
-    "lint": "biome check ."
+    "lint": "biome check . --indent-style=space --line-ending=crlf"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.2.4",
